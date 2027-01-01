@@ -1,0 +1,326 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "How many protein hubs can mass action misplace?"
+  description: "Partner proteins with at most r binding sites per copy compete for M copies of a hub protein in a closed cell. Each hub is free or held by exactly one partner copy. The number of misplaced hubs is half the sum of the absolute differences between the exact equilibrium means and the mass-action values, over the free hubs and those bound to each partner type. Let W(M,r) be its supremum over all systems. Then min(M,r^2)/6 <= W(M,r) <= min(M,C r^2) for all M, r >= 1 with one constant C, W(n^2,r) = n^2 for n >= 1 and r >= n+1, and for every sequence r_M >= 1 the worst misplaced fraction W(M,r_M)/M tends to 0 exactly when r_M/sqrt(M) does. The upper bound follows from a general bound for the change of the mean of a partial sum when independent integer variables with values in intervals of length at most r are conditioned on their sum. Lean proves 4 of 4 compared statements. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/how-many-protein-hubs-can-mass-action-misplace"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.PR", "q-bio.MN"]
+  msc2020: ["60F05", "60E15", "92C45"]
+
+sources:
+  - title: "How many protein hubs can mass action misplace?"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25860723"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25860723"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion archive page with the paper, whose printed proof follows the route of the Lean proof. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/how-many-protein-hubs-can-mass-action-misplace."
+  - title: "Sharp multi-partner equilibrium misallocation envelope for a shared hub protein"
+    authors:
+      - "Tyler B. Hughes"
+    id: "unpublished-companion:shared-protein-allocation-sharp-dimer-envelope-prove"
+    type: paper
+    location: "https://mathdiscoveries.org/results/how-many-protein-hubs-can-mass-action-misplace"
+    relationship: adapts
+    author_endorsement: participated
+    note: "An earlier work of ours, not public yet. AI systems checked its written proof, and no human mathematician has refereed it. The location is the page of the present result. For partners with one site per copy it defines the number of misplaced hubs as misplaced does here, and proves that this number is always below the sharp constant c* = sup over x > 0 of x(1 - I_1(2x)/I_0(2x)), which is about 0.30445. Here I_0 and I_1 are modified Bessel functions. So W(M,1) <= c* for all M >= 1. The upper bound W(M,r) <= min(M, C r^2) for M, r >= 1 in universal_quadratic_valency_law extends the existence of a constant bound from r = 1 to a bound for every r. It is proved by another argument that does not use this work, and its constant is larger and not optimized. The bound by c* is not proved in this package."
+  - title: "Mass action misallocates at most 0.3045 shared protein molecules exactly up to twofold cooperativity"
+    authors:
+      - "Tyler B. Hughes"
+    id: "unpublished-companion:shared-protein-allocation-sharp-dimer-envelope-synthesis"
+    type: paper
+    location: "https://mathdiscoveries.org/results/how-many-protein-hubs-can-mass-action-misplace"
+    relationship: adapts
+    author_endorsement: participated
+    note: "An earlier work of ours, not public yet. AI systems checked its written proof, and no human mathematician has refereed it. The location is the page of the present result. It defines the number of misplaced hubs for binding polynomials of any degree with nonnegative coefficients, as misplaced does here for positive ones. It proves the sharp bound c* of the entry before, about 0.30445, for all mixtures of partners with at most two sites and cooperativity at most 2, and that the bound fails for every cooperativity above 2. Partners with one site are included, so W(M,1) <= c* for all M >= 1. The upper bound W(M,r) <= min(M, C r^2) for M, r >= 1 in universal_quadratic_valency_law holds for every r and every cooperativity. It is proved by another argument that does not use this work, and its constant is larger and not optimized. The bound by c* is not proved in this package."
+  - title: "Stochastic self-assembly of incommensurate clusters"
+    authors:
+      - "M. R. D'Orsogna"
+      - "G. Lakatos"
+      - "T. Chou"
+    id: "https://arxiv.org/abs/1111.4612"
+    type: paper
+    location: "arXiv:1111.4612"
+    relationship: background
+    author_endorsement: n/a
+    note: "The closest published work. For one homogeneous nucleation model with maximum cluster size N, in the limit of strong binding, it states that the mean-field result is asymptotically accurate only in the limit M >> N^2. So the quadratic scale is known in a related model. It has no bound for the total allocation error that holds for all partner types, copy numbers and binding polynomials."
+  - title: "Combinatoric analysis of heterogeneous stochastic self-assembly"
+    authors:
+      - "Maria R. D'Orsogna"
+      - "Bingyu Zhao"
+      - "Bijan Berenji"
+      - "Tom Chou"
+    id: "https://doi.org/10.1063/1.4817202"
+    type: paper
+    location: "The Journal of Chemical Physics 139 (2013), 121918, doi:10.1063/1.4817202"
+    relationship: background
+    author_endorsement: n/a
+    note: "Exact and mass-action cluster numbers for one type of seed that binds a bounded number of particles, compared as functions of the model parameters. Read in the authors' manuscript of March 2013."
+  - title: "First assembly times and equilibration in stochastic coagulation-fragmentation"
+    authors:
+      - "Maria R. D'Orsogna"
+      - "Qi Lei"
+      - "Tom Chou"
+    id: "https://doi.org/10.1063/1.4923002"
+    type: paper
+    location: "The Journal of Chemical Physics 143 (2015), 014112, doi:10.1063/1.4923002"
+    relationship: background
+    author_endorsement: n/a
+    note: "A qualitative remark that the effect of a finite mass vanishes for a fixed cluster size as the mass grows."
+  - title: "Comparison of finite volume canonical and grand canonical Gibbs measures under a mixing condition"
+    authors:
+      - "N. Cancrini"
+      - "F. Martinelli"
+    id: "https://web.ma.utexas.edu/mp_arc/a/99-172"
+    type: paper
+    location: "Markov Processes and Related Fields 6 (2000), 23-72"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bounds between canonical and grand canonical means of local observables for lattice spin models with a mixing condition."
+  - title: "Equivalence of the grand canonical ensemble and the canonical ensemble on 1d-lattice systems"
+    authors:
+      - "Younghak Kwon"
+      - "Jaehun Lee"
+      - "Georg Menz"
+    id: "https://arxiv.org/abs/1910.07702"
+    type: paper
+    location: "arXiv:1910.07702, introduction and main theorems"
+    relationship: background
+    author_endorsement: n/a
+    note: "A comparison of the two means for unbounded real spins on a line."
+  - title: "Equivalence of ensembles for two-species zero-range invariant measures"
+    authors:
+      - "Stefan Grosskinsky"
+    id: "https://arxiv.org/abs/math-ph/0608029"
+    type: paper
+    location: "arXiv:math-ph/0608029"
+    relationship: background
+    author_endorsement: n/a
+    note: "Equivalence of ensembles for zero-range processes with two species, in the limit of many sites."
+  - title: "Bounds for matrices of inclusion probabilities in rejective sampling"
+    authors:
+      - "Simon Ruetz"
+      - "Karin Schnass"
+    id: "https://arxiv.org/abs/2212.09391"
+    type: paper
+    location: "arXiv:2212.09391, introduction and main theorems"
+    relationship: background
+    author_endorsement: n/a
+    note: "Bounds for inclusion probabilities when independent Bernoulli variables are conditioned on their sum. The variables there take only the values 0 and 1."
+  - title: "Open and closed models for networks of queues"
+    authors:
+      - "W. Whitt"
+    id: "https://doi.org/10.1002/j.1538-7305.1984.tb00084.x"
+    type: paper
+    location: "AT&T Bell Laboratories Technical Journal 63 (1984), 1911-1979, doi:10.1002/j.1538-7305.1984.tb00084.x, Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "The same matching of means for closed queueing networks."
+  - title: "Rates of convergence for conditional expectations"
+    authors:
+      - "Sandy L. Zabell"
+    id: "https://doi.org/10.1214/aop/1176994622"
+    type: paper
+    location: "The Annals of Probability 8 (1980), 928-941, doi:10.1214/aop/1176994622, Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "Conditional means of independent variables with one fixed law, given their sum."
+  - title: "Remainder term estimates in a conditional central limit theorem for integer-valued random variables"
+    authors:
+      - "M. P. Quine"
+    id: "https://doi.org/10.1017/s1446788700022187"
+    type: paper
+    location: "Journal of the Australian Mathematical Society. Series A 39 (1985), 75-85, doi:10.1017/s1446788700022187"
+    relationship: background
+    author_endorsement: n/a
+    note: "A normal approximation for identically distributed variables given their sum. The initial comparison used the abstract; the separate novelty search reports a full-text comparison."
+  - title: "Universally valid reduction of multiscale stochastic biochemical systems using simple non-elementary propensities"
+    authors:
+      - "Yun Min Song"
+      - "Hyukpyo Hong"
+      - "Jae Kyoung Kim"
+    id: "https://doi.org/10.1371/journal.pcbi.1008952"
+    type: paper
+    location: "PLOS Computational Biology 17 (2021), e1008952, doi:10.1371/journal.pcbi.1008952, Methods, Eq. 16"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "For one reversible reaction A + B = C, Eq. 16 in the Methods bounds the difference between the deterministic and the exact mean from both sides. With the Fano factor below 1, which the paper also states, this gives a constant upper bound for the number of misplaced hubs for one partner type with one site. The upper bound W(M,r) <= min(M, C r^2) for M, r >= 1 in universal_quadratic_valency_law extends that case to all systems with any number of partner types and at most r sites per copy. It is proved by another argument that does not use this paper, and its constant is not optimized."
+  - title: "Binding reactions at finite systems"
+    authors:
+      - "Ronen Zangi"
+    id: "https://doi.org/10.1039/D1CP05984J"
+    type: paper
+    location: "Physical Chemistry Chemical Physics 24 (2022), 9921-9929, doi:10.1039/D1CP05984J, Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "Averages of the binding of two species in finite systems."
+  - title: "Fluctuations in Mass-Action Equilibrium of Protein Binding Networks"
+    authors:
+      - "Koon-Kiu Yan"
+      - "Dylan Walker"
+      - "Sergei Maslov"
+    id: "https://arxiv.org/abs/0803.1471"
+    type: paper
+    location: "arXiv:0803.1471, introduction and model"
+    relationship: background
+    author_endorsement: n/a
+    note: "The strength of the fluctuations in networks of dimers."
+  - title: "Product-form stationary distributions for deficiency zero chemical reaction networks"
+    authors:
+      - "David F. Anderson"
+      - "Gheorghe Craciun"
+      - "Thomas G. Kurtz"
+    id: "https://arxiv.org/abs/0803.3042"
+    type: paper
+    location: "arXiv:0803.3042, Theorem 4.1"
+    relationship: background
+    author_endorsement: n/a
+    note: "Product-form stationary laws for reaction networks with a complex balanced equilibrium. The equilibrium law in the definitions of this package is a law of this kind. The paper has no bound for the distance between its means and mass action."
+  - title: "Equivalence of ensembles for large vehicle-sharing models"
+    authors:
+      - "Christine Fricker"
+      - "Danielle Tibi"
+    id: "https://arxiv.org/abs/1507.07792"
+    type: paper
+    location: "arXiv:1507.07792, Theorem 4.2"
+    relationship: background
+    author_endorsement: n/a
+    note: "A limit theorem for a product law with bounded and with Poisson coordinates, given the total, when the capacities stay bounded and the network grows. It has no error bound in terms of the capacity."
+  - title: "Gibbs conditioning principle for log-concave independent random variables"
+    authors:
+      - "Eric Cator"
+      - "Pablo A. Ferrari"
+    id: "https://arxiv.org/abs/2512.24910"
+    type: paper
+    location: "arXiv:2512.24910, introduction and main theorem"
+    relationship: background
+    author_endorsement: n/a
+    note: "A limit theorem for independent log-concave variables with different laws, given their sum. It has no error bound in terms of the range of the variables."
+  - title: "Cross Modality of the Extended Binomial Sums"
+    authors:
+      - "Alexander Gnedin"
+    id: "https://arxiv.org/abs/2408.06477"
+    type: paper
+    location: "arXiv:2408.06477, Theorem 2"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Theorem 2 gives a mean-mode rule (generalizing Darroch's rule) that yields the Poisson-binomial ratio inequalities tiltMean_le and le_tiltMean in SquareRootThresholdMassActionAccuracyShared/PoissonBinomial.lean when applied to the two adjacent modes of the tilted law. The Lean proof establishes tiltMean_le and le_tiltMean directly from log-concavity (PB_logConcave) and does not assume Theorem 2."
+  - title: "Solving knapsack with small items via l0-proximity"
+    authors:
+      - "Ce Jin"
+    id: "https://arxiv.org/abs/2307.09454"
+    type: paper
+    location: "arXiv:2307.09454, Lemma 3.2"
+    relationship: adapts
+    author_endorsement: n/a
+    note: "Lemma 3.2: two multisets of integers from 1 to N with no common nonempty subset sum, whose sums differ by less than N, have together at most 2N elements. ZeroSum.lean proves a version of this fact for lists of integers with any total. The Lean proof is self-contained and does not assume the lemma."
+  - title: "Proximity results and faster algorithms for Integer Programming using the Steinitz Lemma"
+    authors:
+      - "Friedrich Eisenbrand"
+      - "Robert Weismantel"
+    id: "https://arxiv.org/abs/1707.00481"
+    type: paper
+    location: "arXiv:1707.00481, introduction"
+    relationship: background
+    author_endorsement: n/a
+    note: "A bound for the distance between an optimal integer solution and an optimal fractional solution of an integer program. It concerns one optimum and not the means of a random law. The knapsack paper of Jin, listed here too, traces its cancellation lemma to it."
+  - title: "Knapsack and Subset Sum with Small Items"
+    authors:
+      - "Adam Polak"
+      - "Lars Rohwedder"
+      - "Karol Węgrzycki"
+    id: "https://doi.org/10.4230/LIPIcs.ICALP.2021.106"
+    type: paper
+    location: "48th International Colloquium on Automata, Languages, and Programming (ICALP 2021), LIPIcs 198 (2021), 106:1-106:19, doi:10.4230/LIPIcs.ICALP.2021.106, Lemma 2.1"
+    relationship: background
+    author_endorsement: n/a
+    note: "Lemma 2.1 bounds the distance between a greedy solution and an optimal solution of a knapsack problem. The knapsack paper of Jin, listed here too, traces its cancellation lemma to this work and to that of Eisenbrand and Weismantel. No Lean theorem assumes it."
+  - title: "A Generalization of the Ternary Binding Model to Membrane-Confined Systems With Finite Copy Number"
+    authors:
+      - "Hamid Bellout"
+      - "Angela Li"
+      - "Dean Bottino"
+      - "Konstantin Piatkov"
+    id: "https://doi.org/10.1002/psp4.70323"
+    type: paper
+    location: "CPT: Pharmacometrics & Systems Pharmacology 15 (2026), e70323, doi:10.1002/psp4.70323, Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "A stochastic model of one ternary complex with finite copy numbers."
+  - title: "Binding and Linkage: Functional Chemistry of Biological Macromolecules"
+    authors:
+      - "Jeffries Wyman"
+      - "Stanley J. Gill"
+    id: "ISBN:978-0-935702-56-9"
+    type: book
+    location: "University Science Books, 1990, ISBN 978-0-935702-56-9"
+    relationship: background
+    author_endorsement: n/a
+    note: "The standard book for the term binding polynomial, which the definitions use. The book was not opened, and no result is taken from it."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "SquareRootThresholdMassActionAccuracyShared"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "SquareRootThresholdMassActionAccuracyShared/Verify.lean"
+  sanity_file: "SquareRootThresholdMassActionAccuracyShared/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 4
+  exact_claims: 9
+  total_claims: 9
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All 4 compared statements are proved in Lean 4 under their stated hypotheses, with no cited result as a hypothesis."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean 4 v4.35.0 and Mathlib v4.35.0 check the proofs, and Verify.lean prints the axioms of all 4 compared theorems and of the other declarations listed in it."
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the published repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while mechanical verification was performed by the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library; Challenge.lean retains Palomar Comparator sorry placeholders, and verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission)."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on compared statements. The mass-action root is defined by choice, and equilibrium_well_posed proves that it is the only positive solution. W(M,r) is a supremum of real numbers, and misplaced_lt gives its upper bound M. The Lean proof of the upper bound takes another route than the first written proof in sources/proof.md, and sources/lean-proof.md compares the two. The paper prints the route of the Lean proof."
+
+review:
+  status: unchecked
+  reviewers: []
+
+alignment:
+  namespace: "SquareRootThresholdMassActionAccuracyShared"
+  theorems:
+    - name: "universal_quadratic_valency_law"
+      informal: "W(M,r) is the supremum, over all systems with M hubs and at most r sites per partner copy, of the number of misplaced hubs. (1) There is one constant C >= 1 with min(M,r^2)/6 <= W(M,r) <= min(M, C r^2) for all M, r >= 1. (2) For M >= 1 and r >= 2, W(M,r) >= min(floor(sqrt M), r-1)^2. (3) W(n^2,r) = n^2 for all n >= 1 and r >= n+1. (4) For every sequence r_M with r_M >= 1 for M >= 1, W(M,r_M)/M tends to 0 as M tends to infinity if and only if r_M/sqrt(M) tends to 0."
+    - name: "conditioning_bound"
+      informal: "There is one constant C >= 1 with W(M,r) <= min(M, C r^2) for all M, r >= 1 and with the following property. Let r >= 1, let Z_i, for i in a finite index set, be independent integer-valued random variables, each almost surely in an interval [a_i, a_i + r] with an integer a_i, and let S be their sum. If m is an integer with P(S = m) > 0 and J is any set of indices, then the mean of the sum of the Z_i over J given S = m differs from the unconditional mean by at most |m - E S| + C r^2."
+    - name: "equilibrium_well_posed"
+      informal: "For every system and every M >= 1 the mass-action equation x + b_1 + ... + b_k = M has exactly one positive solution, which is the root used in the definitions. At this x the joint law of the independent variables is a probability law, the event that the total is M has positive probability, and the exact equilibrium is a probability law."
+    - name: "misplaced_lt"
+      informal: "For every system and every M >= 1 the number of misplaced hubs is less than M."

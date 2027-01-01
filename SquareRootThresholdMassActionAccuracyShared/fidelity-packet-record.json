@@ -1,0 +1,156 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "3a7d5e04c1772e1bc11c2f0919425a55e61b02d2e897421ddd9616ed96449f23",
+    "lake-manifest.json": "a7ee5015f4e9fd8c98301eb22099baf04d8db3596b7e11fed919b3a5f153cc27",
+    "lakefile.toml": "90c27b1b24a18aeb269ef029078f230cf45ee5d24a7889acd659dbc2a1fa0c95",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "834fa95570b01e3e030f3aa138e9b31bfc6b8239697789f53c7369d52f6afa21",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundMean",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.freeMean",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.independentLaw",
+        "details": [
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk",
+        "details": [
+          "Polynomial.natDegree"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk.inj",
+        "details": [
+          "Polynomial.natDegree"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk.injEq",
+        "details": [
+          "Polynomial.natDegree"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw",
+        "details": [
+          "Polynomial.natDegree"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.predictedBound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.rec",
+        "details": [
+          "Polynomial.natDegree"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.root",
+        "details": [
+          "Classical.epsilon"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.conditioning_bound",
+        "details": [
+          "MeasureTheory.integral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+        "details": [
+          "Nat.sqrt",
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "SquareRootThresholdMassActionAccuracyShared.worstMisplaced",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "SquareRootThresholdMassActionAccuracyShared.conditioning_bound": "True",
+      "SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed": "∃ (r : ℕ) (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) (_ : 1 ≤ M), True",
+      "SquareRootThresholdMassActionAccuracyShared.misplaced_lt": "∃ (r : ℕ) (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) (_ : 1 ≤ M), True",
+      "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "SquareRootThresholdMassActionAccuracyShared.conditioning_bound": "2d3dac1793dd0c9fa5b7ef08256ac40cfe238c4a5f9250a6d0312d5609320291",
+      "SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed": "ba4b7d060c92d63fa3e090d2566bbf5328f8054e93ff3c4506d0b52a8203cb0b",
+      "SquareRootThresholdMassActionAccuracyShared.misplaced_lt": "5b5044e8b8dc78abdfe233c18b6edb70d2c81d1ecc852d81e1cd31d23f5d11c9",
+      "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law": "77898c8091e4fca5279b985c10de42d5703103bcef5ab11d5f8b4e19ce75d0f7"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SquareRootThresholdMassActionAccuracyShared"
+}

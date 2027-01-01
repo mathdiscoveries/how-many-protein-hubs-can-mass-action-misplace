@@ -1,0 +1,12 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+    "SquareRootThresholdMassActionAccuracyShared.conditioning_bound",
+    "SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed",
+    "SquareRootThresholdMassActionAccuracyShared.misplaced_lt"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

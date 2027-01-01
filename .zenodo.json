@@ -1,0 +1,148 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "How many protein hubs can mass action misplace?",
+  "description": "Lean 4 formalization of the square-root threshold for the accuracy of mass action. Partner proteins with at most r binding sites per copy compete for M copies of a hub protein in a closed cell. Each hub is free or held by exactly one partner copy. The number of misplaced hubs is half the sum of the absolute differences between the exact equilibrium means and the mass-action values, over the free hubs and those bound to each partner type. Let W(M,r) be its supremum over all systems. Then min(M,r^2)/6 <= W(M,r) <= min(M,C r^2) for all M, r >= 1 with one constant C, W(n^2,r) = n^2 for n >= 1 and r >= n+1, and for every sequence r_M >= 1 the worst misplaced fraction W(M,r_M)/M tends to 0 exactly when r_M/sqrt(M) does. The upper bound follows from a general bound for the change of the mean of a partial sum when independent integer variables with values in intervals of length at most r are conditioned on their sum. Lean proves 4 of 4 compared statements with no cited result as a hypothesis, using only the axioms propext, Classical.choice and Quot.sound. Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "law of mass action",
+    "protein competition",
+    "conditional expectation",
+    "sums of independent random variables",
+    "equivalence of ensembles"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25860723",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://mathdiscoveries.org/results/how-many-protein-hubs-can-mass-action-misplace",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "arXiv:1111.4612",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1063/1.4817202",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1063/1.4923002",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://web.ma.utexas.edu/mp_arc/a/99-172",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:1910.07702",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:math-ph/0608029",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2212.09391",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1002/j.1538-7305.1984.tb00084.x",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1214/aop/1176994622",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1017/s1446788700022187",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1371/journal.pcbi.1008952",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1039/D1CP05984J",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:0803.1471",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:0803.3042",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:1507.07792",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:1707.00481",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.1002/psp4.70323",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "arXiv:2512.24910",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2408.06477",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "arXiv:2307.09454",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.4230/LIPIcs.ICALP.2021.106",
+      "relation": "references",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "978-0-935702-56-9",
+      "relation": "references",
+      "scheme": "isbn",
+      "resource_type": "publication-book"
+    }
+  ],
+  "notes": "Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof."
+}

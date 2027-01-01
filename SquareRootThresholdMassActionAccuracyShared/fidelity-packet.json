@@ -1,0 +1,395 @@
+{
+  "definitions": [
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "types",
+              "type": "ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "copies",
+              "type": "Fin types → ℕ"
+            },
+            {
+              "binder": "explicit",
+              "name": "poly",
+              "type": "Fin types → Polynomial ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "one_le_types",
+              "type": "1 ≤ types"
+            },
+            {
+              "binder": "explicit",
+              "name": "one_le_copies",
+              "type": "∀ (j : Fin types), 1 ≤ copies j"
+            },
+            {
+              "binder": "explicit",
+              "name": "one_le_natDegree",
+              "type": "∀ (j : Fin types), 1 ≤ (poly j).natDegree"
+            },
+            {
+              "binder": "explicit",
+              "name": "natDegree_le",
+              "type": "∀ (j : Fin types), (poly j).natDegree ≤ r"
+            },
+            {
+              "binder": "explicit",
+              "name": "coeff_zero",
+              "type": "∀ (j : Fin types), (poly j).coeff 0 = 1",
+              "type_typed": "∀ (j : Fin types), ((poly j).coeff : ℕ → ℝ) 0 = 1"
+            },
+            {
+              "binder": "explicit",
+              "name": "coeff_pos",
+              "type": "∀ (j : Fin types), ∀ l ≤ (poly j).natDegree, 0 < (poly j).coeff l",
+              "type_typed": "∀ (j : Fin types), ∀ l ≤ (poly j).natDegree, 0 < ((poly j).coeff : ℕ → ℝ) l"
+            }
+          ],
+          "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk",
+          "type": "{r : ℕ} →\n  (types : ℕ) →\n    (copies : Fin types → ℕ) →\n      (poly : Fin types → Polynomial ℝ) →\n        1 ≤ types →\n          (∀ (j : Fin types), 1 ≤ copies j) →\n            (∀ (j : Fin types), 1 ≤ (poly j).natDegree) →\n              (∀ (j : Fin types), (poly j).natDegree ≤ r) →\n                (∀ (j : Fin types), (poly j).coeff 0 = 1) →\n                  (∀ (j : Fin types), ∀ l ≤ (poly j).natDegree, 0 < (poly j).coeff l) →\n                    SquareRootThresholdMassActionAccuracyShared.BindingSystem r"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "types",
+          "projection": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.types",
+          "type": "ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "copies",
+          "projection": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.copies",
+          "type": "Fin types → ℕ"
+        },
+        {
+          "binder": "explicit",
+          "name": "poly",
+          "projection": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.poly",
+          "type": "Fin types → Polynomial ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "one_le_types",
+          "projection": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.one_le_types",
+          "type": "1 ≤ types"
+        },
+        {
+          "binder": "explicit",
+          "name": "one_le_copies",
+          "projection": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.one_le_copies",
+          "type": "∀ (j : Fin types), 1 ≤ copies j"
+        },
+        {
+          "binder": "explicit",
+          "name": "one_le_natDegree",
+          "projection": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.one_le_natDegree",
+          "type": "∀ (j : Fin types), 1 ≤ (poly j).natDegree"
+        },
+        {
+          "binder": "explicit",
+          "name": "natDegree_le",
+          "projection": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.natDegree_le",
+          "type": "∀ (j : Fin types), (poly j).natDegree ≤ r"
+        },
+        {
+          "binder": "explicit",
+          "name": "coeff_zero",
+          "projection": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.coeff_zero",
+          "type": "∀ (j : Fin types), (poly j).coeff 0 = 1",
+          "type_typed": "∀ (j : Fin types), ((poly j).coeff : ℕ → ℝ) 0 = 1"
+        },
+        {
+          "binder": "explicit",
+          "name": "coeff_pos",
+          "projection": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.coeff_pos",
+          "type": "∀ (j : Fin types), ∀ l ≤ (poly j).natDegree, 0 < (poly j).coeff l",
+          "type_typed": "∀ (j : Fin types), ∀ l ≤ (poly j).natDegree, 0 < ((poly j).coeff : ℕ → ℝ) l"
+        }
+      ],
+      "kind": "structure",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem",
+      "type": "ℕ → Type"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.IsMassActionRoot",
+      "type": "{r : ℕ} → SquareRootThresholdMassActionAccuracyShared.BindingSystem r → ℕ → ℝ → Prop",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) (x : ℝ) =>\n  0 < x ∧ x + ∑ j : Fin s.types, s.predictedBound x j = ↑M",
+      "value_typed": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) (x : ℝ) =>\n  0 < x ∧ x + ∑ j : Fin s.types, s.predictedBound x j = (↑M : ℝ)"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.Outcome",
+      "type": "{r : ℕ} → SquareRootThresholdMassActionAccuracyShared.BindingSystem r → Type",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) =>\n  ℕ × ((j : Fin s.types) × Fin (s.copies j) → ℕ)"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundCount",
+      "type": "{r : ℕ} → (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) → Fin s.types → s.Outcome → ℕ",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (j : Fin s.types) (ω : s.Outcome) =>\n  ∑ t : Fin (s.copies j), ω.2 ⟨j, t⟩"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundMean",
+      "type": "{r : ℕ} → (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) → ℕ → Fin s.types → ℝ",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) (j : Fin s.types) =>\n  ∫ (ω : s.Outcome), ↑(s.boundCount j ω) ∂s.equilibrium M",
+      "value_typed": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) (j : Fin s.types) =>\n  ∫ (ω : s.Outcome), (↑(s.boundCount j ω) : ℝ) ∂s.equilibrium M"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.equilibrium",
+      "type": "{r : ℕ} → (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) → ℕ → MeasureTheory.Measure s.Outcome",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) =>\n  (s.independentLaw (s.root M))[|{ω : s.Outcome | s.totalCount ω = M}]"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.freeMean",
+      "type": "{r : ℕ} → SquareRootThresholdMassActionAccuracyShared.BindingSystem r → ℕ → ℝ",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) =>\n  ∫ (ω : s.Outcome), ↑ω.1 ∂s.equilibrium M",
+      "value_typed": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) =>\n  ∫ (ω : s.Outcome), (↑ω.1 : ℝ) ∂s.equilibrium M"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.independentLaw",
+      "type": "{r : ℕ} → (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) → ℝ → MeasureTheory.Measure s.Outcome",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (x : ℝ) =>\n  (ProbabilityTheory.poissonMeasure x.toNNReal).prod\n    (MeasureTheory.Measure.pi fun (i : (j : Fin s.types) × Fin (s.copies j)) => s.occupancyLaw x i.fst)"
+    },
+    {
+      "equations": [
+        {
+          "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced.eq_1",
+          "statement": "∀ {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ), s.misplaced M = (|s.freeMean M - s.root M| + ∑ j : Fin s.types, |s.boundMean M j - s.predictedBound (s.root M) j|) / 2"
+        }
+      ],
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced",
+      "type": "{r : ℕ} → SquareRootThresholdMassActionAccuracyShared.BindingSystem r → ℕ → ℝ",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) =>\n  (|s.freeMean M - s.root M| + ∑ j : Fin s.types, |s.boundMean M j - s.predictedBound (s.root M) j|) / 2"
+    },
+    {
+      "equations": [
+        {
+          "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw.eq_1",
+          "statement": "∀ {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (x : ℝ) (j : Fin s.types), s.occupancyLaw x j = ∑ l ∈ Finset.range ((s.poly j).natDegree + 1), ENNReal.ofReal (((s.poly j).coeff : ℕ → ℝ) l * x ^ l / Polynomial.eval x (s.poly j)) • MeasureTheory.Measure.dirac l"
+        }
+      ],
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw",
+      "type": "{r : ℕ} → (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) → ℝ → Fin s.types → MeasureTheory.Measure ℕ",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (x : ℝ) (j : Fin s.types) =>\n  ∑ l ∈ Finset.range ((s.poly j).natDegree + 1),\n    ENNReal.ofReal ((s.poly j).coeff l * x ^ l / Polynomial.eval x (s.poly j)) • MeasureTheory.Measure.dirac l",
+      "value_typed": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (x : ℝ) (j : Fin s.types) =>\n  ∑ l ∈ Finset.range ((s.poly j).natDegree + 1),\n    ENNReal.ofReal (((s.poly j).coeff : ℕ → ℝ) l * x ^ l / Polynomial.eval x (s.poly j)) • MeasureTheory.Measure.dirac l"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.predictedBound",
+      "type": "{r : ℕ} → (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) → ℝ → Fin s.types → ℝ",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (x : ℝ) (j : Fin s.types) =>\n  ↑(s.copies j) * x * Polynomial.eval x (Polynomial.derivative (s.poly j)) / Polynomial.eval x (s.poly j)",
+      "value_typed": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (x : ℝ) (j : Fin s.types) =>\n  (↑(s.copies j) : ℝ) * x * Polynomial.eval x ((Polynomial.derivative : Polynomial ℝ → Polynomial ℝ) (s.poly j)) /\n    Polynomial.eval x (s.poly j)"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.root",
+      "type": "{r : ℕ} → SquareRootThresholdMassActionAccuracyShared.BindingSystem r → ℕ → ℝ",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ) =>\n  Classical.epsilon (s.IsMassActionRoot M)"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.totalCount",
+      "type": "{r : ℕ} → (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) → s.Outcome → ℕ",
+      "value": "fun {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (ω : s.Outcome) =>\n  ω.1 + ∑ j : Fin s.types, s.boundCount j ω"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootThresholdMassActionAccuracyShared.worstMisplaced",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (M r : ℕ) => ⨆ (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r), s.misplaced M"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundMean",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.freeMean",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.independentLaw",
+      "details": [
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk",
+      "details": [
+        "Polynomial.natDegree"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk.inj",
+      "details": [
+        "Polynomial.natDegree"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk.injEq",
+      "details": [
+        "Polynomial.natDegree"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw",
+      "details": [
+        "Polynomial.natDegree"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.predictedBound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.rec",
+      "details": [
+        "Polynomial.natDegree"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.root",
+      "details": [
+        "Classical.epsilon"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.conditioning_bound",
+      "details": [
+        "MeasureTheory.integral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "details": [
+        "Nat.sqrt",
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.worstMisplaced",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Int.cast : ℤ → ℝ",
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "SquareRootThresholdMassActionAccuracyShared.conditioning_bound",
+      "statement": "∃ (C : ℝ), 1 ≤ C ∧ (∀ (M r : ℕ), 1 ≤ M → 1 ≤ r → SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r ≤ min (↑M) (C * ↑r ^ 2)) ∧ ∀ (r : ℕ), 1 ≤ r → ∀ (ι : Type u) [inst : Fintype ι] (Ω : Type v) [inst_1 : MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (Z : ι → Ω → ℤ), (∀ (i : ι), Measurable (Z i)) → ProbabilityTheory.iIndepFun Z μ → (∀ (i : ι), ∃ (a : ℤ), ∀ᵐ (ω : Ω) ∂μ, a ≤ Z i ω ∧ Z i ω ≤ a + ↑r) → ∀ (m : ℤ), 0 < μ {ω : Ω | ∑ i : ι, Z i ω = m} → ∀ (J : Finset ι), |∫ (ω : Ω), ↑(∑ i ∈ J, Z i ω) ∂μ[|{ω : Ω | ∑ i : ι, Z i ω = m}] - ∑ i ∈ J, ∫ (ω : Ω), ↑(Z i ω) ∂μ| ≤ |↑m - ∫ (ω : Ω), ↑(∑ i : ι, Z i ω) ∂μ| + C * ↑r ^ 2",
+      "statement_sha256": "2d3dac1793dd0c9fa5b7ef08256ac40cfe238c4a5f9250a6d0312d5609320291",
+      "statement_typed": "∃ (C : ℝ), 1 ≤ C ∧ (∀ (M r : ℕ), 1 ≤ M → 1 ≤ r → SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r ≤ min (↑M : ℝ) (C * (↑r : ℝ) ^ 2)) ∧ ∀ (r : ℕ), 1 ≤ r → ∀ (ι : Type u) [inst : Fintype ι] (Ω : Type v) [inst_1 : MeasurableSpace Ω] (μ : MeasureTheory.Measure Ω) [MeasureTheory.IsProbabilityMeasure μ] (Z : ι → Ω → ℤ), (∀ (i : ι), Measurable (Z i)) → ProbabilityTheory.iIndepFun Z μ → (∀ (i : ι), ∃ (a : ℤ), ∀ᵐ (ω : Ω) ∂μ, a ≤ Z i ω ∧ Z i ω ≤ a + (↑r : ℤ)) → ∀ (m : ℤ), 0 < (μ : Set Ω → ENNReal) {ω : Ω | ∑ i : ι, Z i ω = m} → ∀ (J : Finset ι), |∫ (ω : Ω), (↑(∑ i ∈ J, Z i ω) : ℝ) ∂μ[|{ω : Ω | ∑ i : ι, Z i ω = m}] - ∑ i ∈ J, ∫ (ω : Ω), (↑(Z i ω) : ℝ) ∂μ| ≤ |(↑m : ℝ) - ∫ (ω : Ω), (↑(∑ i : ι, Z i ω) : ℝ) ∂μ| + C * (↑r : ℝ) ^ 2"
+    },
+    {
+      "name": "SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed",
+      "statement": "∀ {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ), 1 ≤ M → (∃! x : ℝ, s.IsMassActionRoot M x) ∧ s.IsMassActionRoot M (s.root M) ∧ MeasureTheory.IsProbabilityMeasure (s.independentLaw (s.root M)) ∧ 0 < (s.independentLaw (s.root M)) {ω : s.Outcome | s.totalCount ω = M} ∧ MeasureTheory.IsProbabilityMeasure (s.equilibrium M)",
+      "statement_sha256": "ba4b7d060c92d63fa3e090d2566bbf5328f8054e93ff3c4506d0b52a8203cb0b",
+      "statement_typed": "∀ {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ), 1 ≤ M → (∃! x : ℝ, s.IsMassActionRoot M x) ∧ s.IsMassActionRoot M (s.root M) ∧ MeasureTheory.IsProbabilityMeasure (s.independentLaw (s.root M)) ∧ 0 < (s.independentLaw (s.root M) : Set s.Outcome → ENNReal) {ω : s.Outcome | s.totalCount ω = M} ∧ MeasureTheory.IsProbabilityMeasure (s.equilibrium M)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SquareRootThresholdMassActionAccuracyShared.misplaced_lt",
+      "statement": "∀ {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ), 1 ≤ M → s.misplaced M < ↑M",
+      "statement_sha256": "5b5044e8b8dc78abdfe233c18b6edb70d2c81d1ecc852d81e1cd31d23f5d11c9",
+      "statement_typed": "∀ {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ), 1 ≤ M → s.misplaced M < (↑M : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "statement": "(∃ (C : ℝ), 1 ≤ C ∧ ∀ (M r : ℕ), 1 ≤ M → 1 ≤ r → 1 / 6 * min (↑M) (↑r ^ 2) ≤ SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r ∧ SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r ≤ min (↑M) (C * ↑r ^ 2)) ∧ (∀ (M r : ℕ), 1 ≤ M → 2 ≤ r → ↑(min M.sqrt (r - 1)) ^ 2 ≤ SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r) ∧ (∀ (n r : ℕ), 1 ≤ n → n + 1 ≤ r → SquareRootThresholdMassActionAccuracyShared.worstMisplaced (n ^ 2) r = ↑n ^ 2) ∧ ∀ (r : ℕ → ℕ), (∀ (M : ℕ), 1 ≤ M → 1 ≤ r M) → (Filter.Tendsto (fun (M : ℕ) => SquareRootThresholdMassActionAccuracyShared.worstMisplaced M (r M) / ↑M) Filter.atTop (nhds 0) ↔ Filter.Tendsto (fun (M : ℕ) => ↑(r M) / √↑M) Filter.atTop (nhds 0))",
+      "statement_sha256": "77898c8091e4fca5279b985c10de42d5703103bcef5ab11d5f8b4e19ce75d0f7",
+      "statement_typed": "(∃ (C : ℝ), 1 ≤ C ∧ ∀ (M r : ℕ), 1 ≤ M → 1 ≤ r → 1 / 6 * min (↑M : ℝ) ((↑r : ℝ) ^ 2) ≤ SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r ∧ SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r ≤ min (↑M : ℝ) (C * (↑r : ℝ) ^ 2)) ∧ (∀ (M r : ℕ), 1 ≤ M → 2 ≤ r → (↑(min M.sqrt (r - 1)) : ℝ) ^ 2 ≤ SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r) ∧ (∀ (n r : ℕ), 1 ≤ n → n + 1 ≤ r → SquareRootThresholdMassActionAccuracyShared.worstMisplaced (n ^ 2) r = (↑n : ℝ) ^ 2) ∧ ∀ (r : ℕ → ℕ), (∀ (M : ℕ), 1 ≤ M → 1 ≤ r M) → (Filter.Tendsto (fun (M : ℕ) => SquareRootThresholdMassActionAccuracyShared.worstMisplaced M (r M) / (↑M : ℝ)) Filter.atTop (nhds 0) ↔ Filter.Tendsto (fun (M : ℕ) => (↑(r M) : ℝ) / √(↑M : ℝ)) Filter.atTop (nhds 0))"
+    }
+  ]
+}

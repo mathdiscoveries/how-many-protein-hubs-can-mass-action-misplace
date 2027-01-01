@@ -1,0 +1,341 @@
+{
+  "schema_version": 2,
+  "discipline": "math-bio",
+  "sources_sha256": "6296c7bbfde5fe3d9afc678776cf0a61d9ffbfbd443f6e63c113a6cd81c9ab17",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 256,
+    "compared_theorems": 4,
+    "supporting": 252,
+    "note": "SquareRootThresholdMassActionAccuracyShared/Verify.lean runs #print axioms on 256 declarations: the 4 library theorems that prove the statements compared in Challenge.lean and 252 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "For proteins competing to bind a shared supply of hubs, we prove the proposed square-root threshold for the accuracy of mass action, the equilibrium prediction based on mean counts. The worst number of misplaced hubs is within constant factors of the smaller of the supply and the square of the maximum number of sites per partner. With a supply of n² hubs and up to n + 1 sites per partner, the misplaced fraction can approach one. [Theorem context: W(M,r) is the supremum, over all systems with M hubs and at most r sites per partner copy, of the number of misplaced hubs. (1) There is one constant C >= 1 with min(M,r^2)/6 <= W(M,r) <= min(M, C r^2) for all M, r >= 1. (2) For M >= 1 and r >= 2, W(M,r) >= min(floor(sqrt M), r-1)^2. (3) W(n^2,r) = n^2 for all n >= 1 and r >= n+1. (4) For every sequence r_M with r_M >= 1 for M >= 1, W(M,r_M)/M tends to 0 as M tends to infinity if and only if r_M/sqrt(M) tends to 0.]",
+      "lean_theorem": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "lean_statement_sha256": "77898c8091e4fca5279b985c10de42d5703103bcef5ab11d5f8b4e19ce75d0f7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Part 1 of SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law proves (1 / 6) * min(M, r^2) <= SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r <= min(M, C * r^2) for a single absolute constant C >= 1 and all M >= 1, r >= 1; part 3 proves SquareRootThresholdMassActionAccuracyShared.worstMisplaced (n ^ 2) r = n ^ 2 for n >= 1 and r >= n + 1 (so the supremum misplaced fraction is 1, while SquareRootThresholdMassActionAccuracyShared.misplaced_lt shows no single system attains it); part 4 proves the square-root convergence threshold."
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "The hub allocation theorem proves that the worst fractional error vanishes exactly when the maximum site count grows more slowly than the square root of the hub supply. [Theorem context: W(M,r) is the supremum, over all systems with M hubs and at most r sites per partner copy, of the number of misplaced hubs. (1) There is one constant C >= 1 with min(M,r^2)/6 <= W(M,r) <= min(M, C r^2) for all M, r >= 1. (2) For M >= 1 and r >= 2, W(M,r) >= min(floor(sqrt M), r-1)^2. (3) W(n^2,r) = n^2 for all n >= 1 and r >= n+1. (4) For every sequence r_M with r_M >= 1 for M >= 1, W(M,r_M)/M tends to 0 as M tends to infinity if and only if r_M/sqrt(M) tends to 0.]",
+      "lean_theorem": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "lean_statement_sha256": "77898c8091e4fca5279b985c10de42d5703103bcef5ab11d5f8b4e19ce75d0f7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Part 4 of SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law proves that for every sequence r : ℕ → ℕ with 1 ≤ r M for all 1 ≤ M, SquareRootThresholdMassActionAccuracyShared.worstMisplaced M (r M) / (M : ℝ) tends to 0 along Filter.atTop if and only if (r M : ℝ) / √(M : ℝ) tends to 0 along Filter.atTop."
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "Let x be the positive real solution, which exists and is unique, of the mass balance equation below",
+      "lean_theorem": "SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed",
+      "lean_statement_sha256": "ba4b7d060c92d63fa3e090d2566bbf5328f8054e93ff3c4506d0b52a8203cb0b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SquareRootThresholdMassActionAccuracyShared.Sanity.equilibrium_well_posed_nonvacuous",
+      "justification": "For every s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r and M ≥ 1, SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed proves unique existence of x : ℝ satisfying SquareRootThresholdMassActionAccuracyShared.BindingSystem.IsMassActionRoot s M x, that SquareRootThresholdMassActionAccuracyShared.BindingSystem.root s M satisfies it, that SquareRootThresholdMassActionAccuracyShared.BindingSystem.independentLaw s (s.root M) is a probability measure giving positive probability to the total-M event, and that SquareRootThresholdMassActionAccuracyShared.BindingSystem.equilibrium s M is a probability measure."
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "There is a finite absolute real constant C ≥ 1 such that for every pair M, r, (1/6) min{M, r²} ≤ W(M, r) ≤ min{M, C r²}. [Theorem context: W(M,r) is the supremum, over all systems with M hubs and at most r sites per partner copy, of the number of misplaced hubs. (1) There is one constant C >= 1 with min(M,r^2)/6 <= W(M,r) <= min(M, C r^2) for all M, r >= 1. (2) For M >= 1 and r >= 2, W(M,r) >= min(floor(sqrt M), r-1)^2. (3) W(n^2,r) = n^2 for all n >= 1 and r >= n+1. (4) For every sequence r_M with r_M >= 1 for M >= 1, W(M,r_M)/M tends to 0 as M tends to infinity if and only if r_M/sqrt(M) tends to 0.]",
+      "lean_theorem": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "lean_statement_sha256": "77898c8091e4fca5279b985c10de42d5703103bcef5ab11d5f8b4e19ce75d0f7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Part 1 of SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law quantifies ∃ C : ℝ, 1 ≤ C before ∀ M r : ℕ, 1 ≤ M → 1 ≤ r and proves (1 / 6 : ℝ) * min (M : ℝ) ((r : ℝ) ^ 2) ≤ SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r ≤ min (M : ℝ) (C * (r : ℝ) ^ 2)."
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "For r ≥ 2 the lower bound can be replaced by min{⌊√M⌋, r-1}². [Theorem context: W(M,r) is the supremum, over all systems with M hubs and at most r sites per partner copy, of the number of misplaced hubs. (1) There is one constant C >= 1 with min(M,r^2)/6 <= W(M,r) <= min(M, C r^2) for all M, r >= 1. (2) For M >= 1 and r >= 2, W(M,r) >= min(floor(sqrt M), r-1)^2. (3) W(n^2,r) = n^2 for all n >= 1 and r >= n+1. (4) For every sequence r_M with r_M >= 1 for M >= 1, W(M,r_M)/M tends to 0 as M tends to infinity if and only if r_M/sqrt(M) tends to 0.]",
+      "lean_theorem": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "lean_statement_sha256": "77898c8091e4fca5279b985c10de42d5703103bcef5ab11d5f8b4e19ce75d0f7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Part 2 of SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law proves ∀ M r : ℕ, 1 ≤ M → 2 ≤ r → ((min (Nat.sqrt M) (r - 1) : ℕ) : ℝ) ^ 2 ≤ SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r, where Nat.sqrt M equals ⌊√M⌋ and 2 ≤ r guards r - 1 against truncation."
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "In particular W(n², r) = n² for all positive integers n and all integers r ≥ n+1. [Theorem context: W(M,r) is the supremum, over all systems with M hubs and at most r sites per partner copy, of the number of misplaced hubs. (1) There is one constant C >= 1 with min(M,r^2)/6 <= W(M,r) <= min(M, C r^2) for all M, r >= 1. (2) For M >= 1 and r >= 2, W(M,r) >= min(floor(sqrt M), r-1)^2. (3) W(n^2,r) = n^2 for all n >= 1 and r >= n+1. (4) For every sequence r_M with r_M >= 1 for M >= 1, W(M,r_M)/M tends to 0 as M tends to infinity if and only if r_M/sqrt(M) tends to 0.]",
+      "lean_theorem": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "lean_statement_sha256": "77898c8091e4fca5279b985c10de42d5703103bcef5ab11d5f8b4e19ce75d0f7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Part 3 of SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law proves ∀ n r : ℕ, 1 ≤ n → n + 1 ≤ r → SquareRootThresholdMassActionAccuracyShared.worstMisplaced (n ^ 2) r = (n : ℝ) ^ 2 verbatim."
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "This value is a supremum that is not attained: every single admissible system has error strictly below M.",
+      "lean_theorem": "SquareRootThresholdMassActionAccuracyShared.misplaced_lt",
+      "lean_statement_sha256": "5b5044e8b8dc78abdfe233c18b6edb70d2c81d1ecc852d81e1cd31d23f5d11c9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "SquareRootThresholdMassActionAccuracyShared.Sanity.misplaced_lt_nonvacuous",
+      "justification": "SquareRootThresholdMassActionAccuracyShared.misplaced_lt proves ∀ {r : ℕ} (s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r) (M : ℕ), 1 ≤ M → SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced s M < (M : ℝ), directly showing that no single admissible system attains M."
+    },
+    {
+      "id": "C8",
+      "is_main": true,
+      "informal_statement": "For any sequence of positive integers r_M indexed by positive integers M, W(M, r_M)/M → 0 as M → ∞ if and only if r_M/√M → 0. [Theorem context: W(M,r) is the supremum, over all systems with M hubs and at most r sites per partner copy, of the number of misplaced hubs. (1) There is one constant C >= 1 with min(M,r^2)/6 <= W(M,r) <= min(M, C r^2) for all M, r >= 1. (2) For M >= 1 and r >= 2, W(M,r) >= min(floor(sqrt M), r-1)^2. (3) W(n^2,r) = n^2 for all n >= 1 and r >= n+1. (4) For every sequence r_M with r_M >= 1 for M >= 1, W(M,r_M)/M tends to 0 as M tends to infinity if and only if r_M/sqrt(M) tends to 0.]",
+      "lean_theorem": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "lean_statement_sha256": "77898c8091e4fca5279b985c10de42d5703103bcef5ab11d5f8b4e19ce75d0f7",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Part 4 of SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law proves the exact equivalence between Filter.Tendsto (fun M => SquareRootThresholdMassActionAccuracyShared.worstMisplaced M (r M) / (M : ℝ)) Filter.atTop (nhds 0) and Filter.Tendsto (fun M => (r M : ℝ) / √(M : ℝ)) Filter.atTop (nhds 0) for all r : ℕ → ℕ with ∀ M, 1 ≤ M → 1 ≤ r M; the unconstrained value r 0 does not affect limits along Filter.atTop."
+    },
+    {
+      "id": "C9",
+      "is_main": true,
+      "informal_statement": "The same C can be taken to satisfy the following general conditioning bound. For each positive integer r, let Z_i, indexed by a finite set I (possibly empty), be independent integer-valued variables each supported in some interval of length at most r. Put S = ∑_{i∈I} Z_i. For every integer m with Pr(S=m) > 0 and every subset J ⊆ I, including the empty and full sets, |E[∑_{i∈J} Z_i | S=m] - ∑_{i∈J} E Z_i| ≤ |m - E S| + C r².",
+      "lean_theorem": "SquareRootThresholdMassActionAccuracyShared.conditioning_bound",
+      "lean_statement_sha256": "2d3dac1793dd0c9fa5b7ef08256ac40cfe238c4a5f9250a6d0312d5609320291",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "SquareRootThresholdMassActionAccuracyShared.conditioning_bound quantifies a single C ≥ 1 satisfying both SquareRootThresholdMassActionAccuracyShared.worstMisplaced M r ≤ min (M : ℝ) (C * (r : ℝ) ^ 2) for all 1 ≤ M, 1 ≤ r (which combines with the C-free lower bound of SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law) and the general conditioning inequality over any finite type ι (possibly empty), any probability space (Ω, μ), any independent measurable family Z : ι → Ω → ℤ with each Z i a.s. in [a, a + r] for some a : ℤ (equivalent for integer-valued variables to support in a real interval of length ≤ r), any m : ℤ with 0 < μ {ω | ∑ i, Z i ω = m}, and any J : Finset ι."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (problem setup of the paper; uses binding polynomials in the sense of Wyman, Linked Functions and Reciprocal Effects in Hemoglobin: A Second Look, Advances in Protein Chemistry 19, 1964).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Structure indexed by r : ℕ (assuming nothing on r itself; at r = 0 the fields one_le_types, one_le_natDegree, and natDegree_le make the type uninhabited) packaging types : ℕ with 1 ≤ types, copies : Fin types → ℕ with 1 ≤ copies j, and poly : Fin types → Polynomial ℝ with 1 ≤ (poly j).natDegree ≤ r, (poly j).coeff 0 = 1 (ruling out the zero polynomial), and 0 < (poly j).coeff l for all l ≤ (poly j).natDegree."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.predictedBound",
+      "discipline": "math-bio",
+      "canonical_reference": "Wyman, Linked Functions and Reciprocal Effects in Hemoglobin: A Second Look, Advances in Protein Chemistry 19 (1964) (mean occupancy x Q'(x)/Q(x) from the binding polynomial); scaled by copy count and stated in the problem setup of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines (s.copies j : ℝ) * x * Polynomial.eval x (Polynomial.derivative (s.poly j)) / Polynomial.eval x (s.poly j) for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r, x : ℝ, and j : Fin s.types. The definition assumes nothing about x, so if Polynomial.eval x (s.poly j) = 0 then Lean real division returns 0; positivity of Polynomial.eval x (s.poly j) for 0 ≤ x is proved in SquareRootThresholdMassActionAccuracyShared.BindingSystem.poly_eval_pos."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.IsMassActionRoot",
+      "discipline": "math-bio",
+      "canonical_reference": "Wyman, Linked Functions and Reciprocal Effects in Hemoglobin: A Second Look, Advances in Protein Chemistry 19 (1964) and Anderson, Craciun and Kurtz, Product-form stationary distributions for deficiency zero chemical reaction networks (arXiv:0803.3042) (mass-action conservation balance); stated in the problem setup of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Predicate on s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r, M : ℕ, and x : ℝ stating 0 < x ∧ x + ∑ j : Fin s.types, s.predictedBound x j = (M : ℝ). The definition assumes nothing on M; existence and uniqueness of x for 1 ≤ M are proved in SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.root",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (problem setup of the paper, selecting the positive solution of the mass-action balance equation).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines Classical.epsilon (s.IsMassActionRoot M) for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r and M : ℕ. The definition assumes nothing on M, so when no real number satisfies s.IsMassActionRoot M it returns an arbitrary real number via Classical.epsilon; SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed assumes 1 ≤ M and proves unique existence together with s.IsMassActionRoot M (s.root M)."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.Outcome",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (problem setup of the paper).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Abbreviation for ℕ × ((j : Fin s.types) × Fin (s.copies j) → ℕ) for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r, pairing a natural-number first coordinate with a natural-number value for each type-copy pair without imposing any upper bound on the coordinates."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw",
+      "discipline": "math-bio",
+      "canonical_reference": "Wyman, Linked Functions and Reciprocal Effects in Hemoglobin: A Second Look, Advances in Protein Chemistry 19 (1964) (binding-polynomial state weights a_l x^l / Q(x)); stated in the problem setup of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the MeasureTheory.Measure ℕ given by ∑ l ∈ Finset.range ((s.poly j).natDegree + 1), ENNReal.ofReal ((s.poly j).coeff l * x ^ l / Polynomial.eval x (s.poly j)) • MeasureTheory.Measure.dirac l for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r, x : ℝ, and j : Fin s.types. The definition assumes nothing on x: if Polynomial.eval x (s.poly j) = 0 then real division returns 0, and negative real quotients are clamped to 0 by ENNReal.ofReal; SquareRootThresholdMassActionAccuracyShared.BindingSystem.isProbabilityMeasure_occupancyLaw assumes 0 ≤ x and proves it is a probability measure."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.independentLaw",
+      "discipline": "math-bio",
+      "canonical_reference": "Anderson, Craciun and Kurtz, Product-form stationary distributions for deficiency zero chemical reaction networks (arXiv:0803.3042) (unconditioned product-form law); stated in the problem setup of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines (ProbabilityTheory.poissonMeasure x.toNNReal).prod (MeasureTheory.Measure.pi fun i => s.occupancyLaw x i.fst) on s.Outcome for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r and x : ℝ. The definition assumes nothing on x, so Real.toNNReal clamps any x ≤ 0 to 0; SquareRootThresholdMassActionAccuracyShared.BindingSystem.isProbabilityMeasure_independentLaw assumes 0 ≤ x and proves it is a probability measure."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundCount",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (problem setup of the paper).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the natural number ∑ t : Fin (s.copies j), ω.2 ⟨j, t⟩ for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r, j : Fin s.types, and ω : s.Outcome."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.totalCount",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (problem setup of the paper).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the natural number ω.1 + ∑ j : Fin s.types, s.boundCount j ω for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r and ω : s.Outcome."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.equilibrium",
+      "discipline": "math-bio",
+      "canonical_reference": "Anderson, Craciun and Kurtz, Product-form stationary distributions for deficiency zero chemical reaction networks (arXiv:0803.3042) (product-form stationary distribution conditioned on a conservation class); stated in the problem setup of this work.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines ProbabilityTheory.cond (s.independentLaw (s.root M)) {ω : s.Outcome | s.totalCount ω = M} on s.Outcome for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r and M : ℕ. The definition assumes nothing on M, so if the conditioning event has measure 0 or ⊤ then ProbabilityTheory.cond evaluates to the zero measure; SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed assumes 1 ≤ M and proves strictly positive event measure and MeasureTheory.IsProbabilityMeasure (s.equilibrium M)."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.freeMean",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (problem setup of the paper).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the Bochner integral ∫ ω : s.Outcome, (ω.1 : ℝ) ∂s.equilibrium M for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r and M : ℕ. The definition assumes nothing on M, and Mathlib's Bochner integral defaults to 0 when the integrand is not integrable; SquareRootThresholdMassActionAccuracyShared.BindingSystem.integrable_of_le_total assumes 1 ≤ M and proves integrability under s.equilibrium M."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundMean",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (problem setup of the paper).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the Bochner integral ∫ ω : s.Outcome, (s.boundCount j ω : ℝ) ∂s.equilibrium M for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r, M : ℕ, and j : Fin s.types. The definition assumes nothing on M, and Mathlib's Bochner integral returns 0 if the integrand is not integrable; for 1 ≤ M, integrability is proved via SquareRootThresholdMassActionAccuracyShared.BindingSystem.integrable_of_le_total and SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundCount_le_total."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (problem setup of the paper).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines (|s.freeMean M - s.root M| + ∑ j : Fin s.types, |s.boundMean M j - s.predictedBound (s.root M) j|) / 2 in ℝ for s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r and M : ℕ, with real subtraction and division by the nonzero constant 2. The definition assumes nothing on M (at M = 0 its subterms may hit fallback values); SquareRootThresholdMassActionAccuracyShared.misplaced_lt assumes 1 ≤ M and bounds s.misplaced M < (M : ℝ)."
+    },
+    {
+      "decl": "SquareRootThresholdMassActionAccuracyShared.worstMisplaced",
+      "discipline": "math-bio",
+      "canonical_reference": "Defined by this work (problem setup and main theorem statement of the paper).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the conditionally complete real supremum ⨆ s : SquareRootThresholdMassActionAccuracyShared.BindingSystem r, s.misplaced M for M r : ℕ. The definition assumes nothing on M or r, so Lean's real iSup evaluates to 0 if SquareRootThresholdMassActionAccuracyShared.BindingSystem r is empty (such as at r = 0) or if the range is unbounded above; SquareRootThresholdMassActionAccuracyShared.bddAbove_misplaced proves boundedness above for 1 ≤ M, and SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law assumes 1 ≤ M and 1 ≤ r."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem",
+      "kind": "junk_value_api",
+      "justification": "SquareRootThresholdMassActionAccuracyShared.BindingSystem enforces coeff_zero : ∀ j, (poly j).coeff 0 = 1 and one_le_natDegree : ∀ j, 1 ≤ (poly j).natDegree, ruling out poly j = 0 so Polynomial.natDegree is always the true algebraic degree."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundMean",
+      "kind": "junk_value_api",
+      "justification": "For 1 ≤ M, SquareRootThresholdMassActionAccuracyShared.BindingSystem.integrable_of_le_total and SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundCount_le_total prove Bochner integrability of s.boundCount j under SquareRootThresholdMassActionAccuracyShared.BindingSystem.equilibrium s M, so MeasureTheory.integral never falls back to 0."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.freeMean",
+      "kind": "junk_value_api",
+      "justification": "For 1 ≤ M, SquareRootThresholdMassActionAccuracyShared.BindingSystem.integrable_of_le_total proves Bochner integrability of ω.1 under SquareRootThresholdMassActionAccuracyShared.BindingSystem.equilibrium s M, so MeasureTheory.integral never falls back to 0."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.independentLaw",
+      "kind": "junk_value_api",
+      "justification": "For 1 ≤ M, SquareRootThresholdMassActionAccuracyShared.BindingSystem.root_pos and SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed prove 0 < s.root M, so Real.toNNReal does not clamp s.root M."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced",
+      "kind": "division_operator",
+      "justification": "Division in SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced is by the nonzero constant 2 in ℝ."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced",
+      "kind": "nat_truncating_sub",
+      "justification": "Static false positive: both subtractions in SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced are in ℝ rather than ℕ."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk",
+      "kind": "junk_value_api",
+      "justification": "Auto-generated constructor for SquareRootThresholdMassActionAccuracyShared.BindingSystem inheriting coeff_zero : ∀ j, (poly j).coeff 0 = 1, so poly j ≠ 0 and Polynomial.natDegree is always the true degree."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk.inj",
+      "kind": "junk_value_api",
+      "justification": "Auto-generated constructor injectivity lemma for SquareRootThresholdMassActionAccuracyShared.BindingSystem; coeff_zero excludes poly j = 0 so Polynomial.natDegree has no junk case."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.mk.injEq",
+      "kind": "junk_value_api",
+      "justification": "Auto-generated constructor equality lemma for SquareRootThresholdMassActionAccuracyShared.BindingSystem; coeff_zero excludes poly j = 0 so Polynomial.natDegree has no junk case."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw",
+      "kind": "division_operator",
+      "justification": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.poly_eval_pos proves 0 < Polynomial.eval x (s.poly j) for all 0 ≤ x (in particular at s.root M > 0 by SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed), so division by zero cannot occur for 0 ≤ x."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw",
+      "kind": "junk_value_api",
+      "justification": "Because SquareRootThresholdMassActionAccuracyShared.BindingSystem enforces (s.poly j).coeff 0 = 1, s.poly j ≠ 0 and Polynomial.natDegree gives the true degree."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.predictedBound",
+      "kind": "division_operator",
+      "justification": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.poly_eval_pos proves 0 < Polynomial.eval x (s.poly j) for all 0 ≤ x (in particular at s.root M > 0 by SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed), so real division has a strictly positive denominator for 0 ≤ x."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.rec",
+      "kind": "junk_value_api",
+      "justification": "Auto-generated recursor for SquareRootThresholdMassActionAccuracyShared.BindingSystem; coeff_zero excludes poly j = 0 so Polynomial.natDegree has no junk case."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.BindingSystem.root",
+      "kind": "junk_value_api",
+      "justification": "For every 1 ≤ M, SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed proves both unique existence of a positive root and s.IsMassActionRoot M (s.root M), so Classical.epsilon selects that unique root."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.conditioning_bound",
+      "kind": "junk_value_api",
+      "justification": "Under the hypotheses of SquareRootThresholdMassActionAccuracyShared.conditioning_bound, each Z i is measurable and almost surely bounded in [a, a + r] under probability measure μ, and 0 < μ {ω | ∑ i, Z i ω = m} yields a probability conditional measure absolutely continuous with respect to μ, so all MeasureTheory.integral terms are genuinely integrable (proved in SquareRootThresholdMassActionAccuracyShared.conditional_mean_bound)."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "kind": "division_operator",
+      "justification": "Division in 1 / 6 has nonzero constant denominator 6, and the Filter.Tendsto limits along Filter.atTop depend only on M ≥ 1 where (M : ℝ) > 0 and √(M : ℝ) > 0."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "kind": "junk_value_api",
+      "justification": "Nat.sqrt M is the exact floor square root on ℕ with no junk branch, and Real.sqrt is applied only to nonnegative (M : ℝ)."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law",
+      "kind": "nat_truncating_sub",
+      "justification": "Natural-number subtraction r - 1 in part 2 of SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law is guarded by 2 ≤ r, so r - 1 ≥ 1 and truncation cannot occur."
+    },
+    {
+      "declaration": "SquareRootThresholdMassActionAccuracyShared.worstMisplaced",
+      "kind": "junk_value_api",
+      "justification": "For 1 ≤ M and 1 ≤ r, SquareRootThresholdMassActionAccuracyShared.BindingSystem r is nonempty (witnessed by SquareRootThresholdMassActionAccuracyShared.Sanity.bindingSystem_exists) and the range of s.misplaced M is bounded above by M via SquareRootThresholdMassActionAccuracyShared.bddAbove_misplaced, so real iSup never hits its fallback 0."
+    }
+  ]
+}

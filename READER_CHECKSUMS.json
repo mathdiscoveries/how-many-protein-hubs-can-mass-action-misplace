@@ -1,0 +1,389 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "b359898725027a8530cbe9360c7f86ba576fc3489ffcc978e34816fd02a5c544",
+      "source_lines": 10,
+      "reader_sha256": "ef3ba12effcad8e227053bb4849d72d4a961913869bd49bfb0d5741031f7664a",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "942d9b784c0cd8ceaf7d8799465712c9a2cbf305c0a1c4452b3bbaef6c74d047",
+      "source_lines": 206,
+      "reader_sha256": "a0ae0a542db470a5c32a8ee86d3a7cfaaaf14ca8d1d3838cc7a92ec1bd138f92",
+      "reader_lines": 208,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "SquareRootThresholdMassActionAccuracyShared/Allocation.lean",
+      "source_sha256": "a1efbb9e6075ff1ac111954c927e8825bc9ba414b893161869ab559e09849769",
+      "source_lines": 402,
+      "reader_sha256": "a1efbb9e6075ff1ac111954c927e8825bc9ba414b893161869ab559e09849769",
+      "reader_lines": 402,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "5e88acdee4a44f4a5ad72cc3787164ad86a1fc32e97f2421a93dc5b19d5b509e",
+      "dossier_code_sha256": "3d0b52d8ae0b8da04483e779615d1a1bbc6665ea617323b9915fd0faa9602749",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "mod_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "mod_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          267,
+          false,
+          "decl_doc"
+        ],
+        [
+          307,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootThresholdMassActionAccuracyShared/Bernoulli.lean",
+      "source_sha256": "cf3b83f2f6bf97f69da6738029091d00e478fead8d74abfd3b6628b424a4512b",
+      "source_lines": 549,
+      "reader_sha256": "cf3b83f2f6bf97f69da6738029091d00e478fead8d74abfd3b6628b424a4512b",
+      "reader_lines": 549,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "65908a358c28265eaca4a5822a450554d43296eb6af934fe82530d71db3a35a7",
+      "dossier_code_sha256": "a639288f2c831d23662f05e704b4cddc6b7d6674eb46db725ac9342c6e13776b",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "mod_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          233,
+          false,
+          "mod_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          319,
+          false,
+          "decl_doc"
+        ],
+        [
+          451,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootThresholdMassActionAccuracyShared/Energy.lean",
+      "source_sha256": "92c954252225a193d637b614dd31e5eda64a8b253f40623a2bf39f1ff0520f14",
+      "source_lines": 301,
+      "reader_sha256": "92c954252225a193d637b614dd31e5eda64a8b253f40623a2bf39f1ff0520f14",
+      "reader_lines": 301,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "273ff76af9318b650c98854bbb305b8595aca93c661173156eda42c427074067",
+      "dossier_code_sha256": "a1eeb22f0a6e9749ebeb3be198119847f9599b16f7f11bacaf54d71a458c556d",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          175,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootThresholdMassActionAccuracyShared/GroupedBound.lean",
+      "source_sha256": "aea8de30a7c88e68625f91e507af6de16f913f581ffc08a166758c8ddf4bc2f9",
+      "source_lines": 476,
+      "reader_sha256": "aea8de30a7c88e68625f91e507af6de16f913f581ffc08a166758c8ddf4bc2f9",
+      "reader_lines": 476,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "40b49bef189597d47aeeeea7a83e6f01c2f7cbe5b0b4d5186b909c7d41ac4fa4",
+      "dossier_code_sha256": "5dcf6b50088828ec436824c75a2d3470873f89da23ad69d685d8cc0cf0dddf20",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          273,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootThresholdMassActionAccuracyShared/ShortZero.lean",
+      "source_sha256": "764182ce9b63ddde6b2cf52d66feea7069a44f72ceea8f90690dd0d566567b64",
+      "source_lines": 637,
+      "reader_sha256": "764182ce9b63ddde6b2cf52d66feea7069a44f72ceea8f90690dd0d566567b64",
+      "reader_lines": 637,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "0e9b88748c4f2fd014437174b629f7165db7c05bc2e60191a4f30f523160fb91",
+      "dossier_code_sha256": "1cd530f3c2252bd4b7530ad397ae73bb84736f02f8b00e810872f32fd2989bb6",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          119,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          186,
+          false,
+          "decl_doc"
+        ],
+        [
+          291,
+          false,
+          "decl_doc"
+        ],
+        [
+          358,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ],
+        [
+          425,
+          false,
+          "decl_doc"
+        ],
+        [
+          500,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootThresholdMassActionAccuracyShared/fidelity-packet-record.json",
+      "source_sha256": "44058547c94ff6d859e29385f4dd5ffafc9b9faf244800047cbaa84e4f91b65b",
+      "source_lines": 161,
+      "reader_sha256": "3c7891f1c5a3acca00727c3a89e166949eee3ac5db596b0e17eb54b44c251395",
+      "reader_lines": 156,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SquareRootThresholdMassActionAccuracyShared/fidelity.json",
+      "source_sha256": "bd4e4872908f46ff8b77a521ea033cd0a30df64bc7538a41906e24e0bfadbff1",
+      "source_lines": 359,
+      "reader_sha256": "d3dfc1b86a02392ce1ee9101c0dac8a379db8646ce7725a3d174c7ae447fe188",
+      "reader_lines": 341,
+      "summary": "standalone reader metadata export; reader prose normalized"
+    },
+    {
+      "path": "SquareRootThresholdMassActionAccuracyShared/receipt.json",
+      "source_sha256": "d5fcee5cf777a9b7c0a29f83d54f9fcbd66441a8c577c62d8532a2c87f39e56e",
+      "source_lines": 3532,
+      "reader_sha256": "5008be0d9d6225c3f3254dc9b0eb9d7c30f461f262232fd27c2b64577b954c25",
+      "reader_lines": 3236,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "980d14730f96c1909b1958281d8236f12189d8cc8392760213879d9f6a0d9456",
+      "source_lines": 326,
+      "reader_sha256": "7fb7bf944ce10457028e85bfe1cc65b327459b48564a6fd3cc853bc1030004ae",
+      "reader_lines": 326,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

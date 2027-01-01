@@ -1,0 +1,540 @@
+'SquareRootThresholdMassActionAccuracyShared.universal_quadratic_valency_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.conditioning_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.equilibrium_well_posed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.misplaced_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.abs_sum_boundMean_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.ae_totalCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundCount_le_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.boundMean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.coeff_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.existsUnique_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.freeMean_add_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.freeMean_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.independentLaw_allFree_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.independentLaw_event_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.independentLaw_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.integrable_of_le_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.integral_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.isMassActionRoot_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.isProbabilityMeasure_equilibrium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.isProbabilityMeasure_independentLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.isProbabilityMeasure_occupancyLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.lawMean_occ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.misplaced_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.occ_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.occupancyLaw_singleton' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.poly_eval_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.predictedBound_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.predictedBound_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.predictedBound_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.predictedBound_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.root_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.root_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.split_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.split_trials_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.sum_occ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.tendsto_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.BindingSystem.totalCount_allFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.LawData.coeff_bindPoly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.LawData.coeff_bindPoly_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.LawData.eval_bindPoly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.LawData.natDegree_bindPoly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.LawData.occ_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.LawData.predictedBound_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.LawData.root_system' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.LawData.sum_occ_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.LawData.worst_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_logConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_shift_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.PB_shift_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Within.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.abs_dev_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.abs_le_energy_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.abs_le_mul_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.abs_le_of_cut_ne_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.abs_partSum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.abs_slope_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.bddAbove_misplaced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.bernoulli_at_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.bernoulli_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.bernoulli_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.card_collision_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.card_double_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.card_isolated_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.card_le_residues' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.card_mul_PB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.card_two_valued_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.cheap_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.cheap_of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.cheap_of_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.cheap_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.conditional_mean_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.contract_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.countWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.count_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.cut_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.cut_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.cut_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.cut_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.dist_le_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.en_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.energy_le_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.energy_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.excess_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.excess_abs_le_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.excess_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.excess_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_cheap_zero_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_closed_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_short_closed_walk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_short_zero_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_subset_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_subset_dvd_of_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exists_zero_sum_near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.exp_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.grouped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.integral_comp_eq_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.integral_cond_finset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.lawGap_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.lawGap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.law_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.le_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.le_half_abs_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.le_lengthBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.le_tiltMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.lengthBound_two_pow' depends on axioms: [propext]
+'SquareRootThresholdMassActionAccuracyShared.levelSum_two_point' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.logSlope_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.logSlope_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.mass_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.mean_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.mem_big' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.mem_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.merge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.misplaced_le_worst' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.mult_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.no_favoured_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.not_both_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.pairProb_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.pairWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.pair_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.partSum_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.partSum_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.partSum_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.partSum_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.part_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.part_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.part_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.part_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.pois_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.pois_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.prod_padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.ratio_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.ratio_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.round_all_but_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.slope_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.slope_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.spike_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.spikes_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sq_div_le_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.square_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.stepCost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_PB_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_by_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_card_mul_trialWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_counts_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_exp_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_geometric_weighted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_natAbs_sub_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_padded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_part_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_prod_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_spike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_translate_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_trialLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_trialWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.sum_trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.tiltMean_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.tiltMean_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.tiltMean_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.tiltMean_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.tilt_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.tilt_trialWeight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialMean_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialMean_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialVar_le_card_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialVar_le_mean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialVar_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialVar_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialVar_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialWeight_insert_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialWeight_insert_right' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialWeight_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialWeight_nonneg'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.trialWeight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.walk_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.window_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.worst_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.worst_ge_of_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.worst_ge_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.worst_ge_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.worst_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.young_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.zero_free_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.bindingSystem_exists' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.bindingSystem_no_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.bindingSystem_zero_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.conditioning_bound_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demoOutcome_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_boundCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_boundMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_boundMean_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_equilibrium_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_equilibrium_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_eval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_event' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_freeMean' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_freeMean_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_independentLaw_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_independentLaw_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_independentLaw_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_index' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_isMassActionRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_misplaced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_misplaced_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_not_isMassActionRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_occupancyLaw_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_occupancyLaw_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_occupancyLaw_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_occupancyLaw_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_outcome' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_predictedBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_predictedBound_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_prod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_root' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_root_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_root_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.demo_totalCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.duo_boundCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.duo_boundCount_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.duo_predictedBound_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.duo_predictedBound_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.duo_totalCount' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.duo_totalCount_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.equilibrium_well_posed_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.isProbabilityMeasure_coin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.linear_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.linear_natDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.misplaced_lt_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.quadratic_coeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.quadratic_law_fast_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.quadratic_law_ranges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.quadratic_law_slow_sequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.quadratic_natDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.worstMisplaced_one_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootThresholdMassActionAccuracyShared.Sanity.worstMisplaced_one_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
