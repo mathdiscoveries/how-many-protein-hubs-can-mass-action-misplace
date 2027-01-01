@@ -1,0 +1,125 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "below_limit_n1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_limit_n1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "below_limit_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_limit_n2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "below_limit_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_limit_n3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "below_limit_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "near_limit_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "row4_sign",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "row4_not_monotone",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "one_sixth",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constant",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "family": "1 & 1 & 0.7595 & 0.8983 & 0.9000 & 0.9000 & 0.9000 \\\\\n2 & 4 & 0.1099 & 0.7920 & 0.8988 & 0.9000 & 0.9000 \\\\\n3 & 9 & 0.0111 & 0.1120 & 0.8324 & 0.8993 & 0.9000 \\\\\n4 & 16 & 0.0097 & 0.0052 & 0.1441 & 0.8548 & 0.8995 \\\\"
+  },
+  "values": {
+    "ex_D": {
+      "auxiliary": false,
+      "key": "ex_D",
+      "note": "",
+      "ratio": null,
+      "raw": "3.5950",
+      "tex": "3.5950",
+      "word": null
+    },
+    "ex_exact_a": {
+      "auxiliary": false,
+      "key": "ex_exact_a",
+      "note": "",
+      "ratio": null,
+      "raw": "3.9948",
+      "tex": "3.9948",
+      "word": null
+    },
+    "ex_exact_b": {
+      "auxiliary": false,
+      "key": "ex_exact_b",
+      "note": "",
+      "ratio": null,
+      "raw": "0.0050",
+      "tex": "0.0050",
+      "word": null
+    },
+    "ex_pred_a": {
+      "auxiliary": false,
+      "key": "ex_pred_a",
+      "note": "",
+      "ratio": null,
+      "raw": "0.4000",
+      "tex": "0.4000",
+      "word": null
+    },
+    "ex_pred_b": {
+      "auxiliary": false,
+      "key": "ex_pred_b",
+      "note": "",
+      "ratio": null,
+      "raw": "3.6000",
+      "tex": "3.6000",
+      "word": null
+    },
+    "frac_n4_e2": {
+      "auxiliary": false,
+      "key": "frac_n4_e2",
+      "note": "",
+      "ratio": null,
+      "raw": "0.0097",
+      "tex": "0.0097",
+      "word": null
+    }
+  }
+}
